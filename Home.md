@@ -1,2 +1,2 @@
 To do:
-[ ] Replicate results of binarization paper
+- [ ] Replicate results of binarization paper
