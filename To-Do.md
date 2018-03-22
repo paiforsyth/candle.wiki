@@ -1,4 +1,6 @@
 To Do:
-- [ ] Replicate results of binarization paper
-- [ ] Try more weight thresholding for cifar100 models. Try on shuffle net
+- [x] Replicate results of binarization paper (mostly)
+- [x] Try more weight thresholding for cifar100 models. Try on shuffle net
+- [ ] Implement groupwise channel pruning for resnext and shufflenet.
+- [ ] Implement automatic multiply counting
 - [ ] Investigate l0 norm penalty. First start with small models.
