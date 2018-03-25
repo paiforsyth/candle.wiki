@@ -7,3 +7,4 @@ To Do:
 - [x] Investigate l0 norm penalty. First start with small models.
 - [ ] Implement 2d kernel pruning (if I can find a solid argument for its efficiency)
 - [ ] Implement matrix factorization
+- [ ] Implement reporting of number of multiplies per layer type
