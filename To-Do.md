@@ -6,3 +6,4 @@ To Do:
 - [x] Implement automatic multiply counting
 - [x] Investigate l0 norm penalty. First start with small models.
 - [ ] Implement 2d kernel pruning
+- [ ] Implement matrix factorization
