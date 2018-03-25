@@ -5,5 +5,5 @@ To Do:
 - [ ] Implement convolutional-group-wise (not channel-wise) channel pruning for resnext and shufflenet.
 - [x] Implement automatic multiply counting
 - [x] Investigate l0 norm penalty. First start with small models.
-- [ ] Implement 2d kernel pruning
+- [ ] Implement 2d kernel pruning (if I can find a solid argument for its efficiency)
 - [ ] Implement matrix factorization
