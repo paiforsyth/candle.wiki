@@ -10,3 +10,4 @@ To Do:
 - [ ] Implement reporting of number of multiplies per layer type.  (Could be difficult.  How do we get it to classify bottleneck layers together, but separate from other conv2d layers. Could instead just present full report of multiplies for all layers at end of training)
 - [ ] Try knowledge distillation
 - [ ] compare shufflenet to resnet with similar number of paramrters
+- [ ] compare various weight and acitivation binarization schemes
