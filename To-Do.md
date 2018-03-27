@@ -7,7 +7,7 @@ To Do:
 - [x] Investigate l0 norm penalty. First start with small models.
 - [ ] Implement 2d kernel pruning (if I can find a solid argument for its efficiency)
 - [ ] Implement matrix factorization (Could be harder to do with groups.  Probably need 1 factorization per group)
-- [ ] Implement reporting of number of multiplies per layer type.  (Could be difficult.  How do we get it to classify bottleneck layers together, but separate from other conv2d layers. Could instead just present full report of multiplies for all layers at end of training)
+- [ ] Implement reporting of number of multiplies per layer type.  (Could be difficult.  Guess I would need to tag layers that should be grouped together in the report.  Or just report everything)
 - [x] Try knowledge distillation
 - [ ] compare shufflenet to resnet with similar number of parameters
 - [ ] compare various weight and activation binarization schemes
