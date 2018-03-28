@@ -13,7 +13,7 @@ Accuracy: 0.8987.
 
 Approx number of multiplies: 102780928
 
-0.9068
+Accuracy: 0.9068
 
 
 # Small Resnet (Cifar 100)
