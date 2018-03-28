@@ -11,3 +11,4 @@ To Do:
 - [x] Try knowledge distillation
 - [ ] compare shufflenet to resnet with similar number of parameters
 - [ ] compare various weight and activation binarization schemes
+- [ ] compare factorized zagnet with retraining to the same (factorized) architecture trained from scratch,
