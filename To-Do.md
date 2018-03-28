@@ -13,3 +13,4 @@ To Do:
 - [ ] compare various weight and activation binarization schemes
 - [ ] compare factorized zagnet with retraining to the same (factorized) architecture trained from scratch,
 - [ ] Compare l0 penalized zagnet with retraining with same architecture
+- [ ] compare l0 penalized zagnet with scheduled pruning
