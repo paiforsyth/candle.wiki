@@ -12,3 +12,4 @@ To Do:
 - [ ] compare shufflenet to resnet with similar number of parameters
 - [ ] compare various weight and activation binarization schemes
 - [ ] compare factorized zagnet with retraining to the same (factorized) architecture trained from scratch,
+- [ ] Compare l0 penalized zagnet with retraining with same architecture
