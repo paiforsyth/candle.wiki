@@ -8,6 +8,15 @@ Approx number of multiplies: 118 448 128
 
 Accuracy: 0.8987.
 
+## Matrix Factorization
+**Model:** --save_prefix=zag --dataset_for_classification=cifar10 --model_type=squeezenet --squeezenet_out_dim=10 --squeezenet_in_channels=3 --squeezenet_mode=zag_fire --squeezenet_zag_fire_dropout=0 --squeezenet_pool_interval_mode=multiply --squeezenet_base=16 --squeezenet_freq=9 --squeezenet_num_fires=24 --squeezenet_pool_interval=9 --squeezenet_conv1_stride=1 --squeezenet_conv1_size=3 --squeezenet_num_conv1_filters=16 --squeezenet_pooling_count_offset=0 --squeezenet_max_pool_size=2 --batch_size=64 --num_epochs=120 --optimizer=sgd --sgd_momentum=0.9 --init_lr=0.2 --lr_scheduler=epoch_anneal --epoch_anneal_numcycles=1 --epoch_anneal_save_last --squeezenet_num_layer_chunks=1 --squeezenet_zag_dont_bypass_last --count_multiplies_every_cycle --factorize_use_factors --create_svd_rank_prop=0.5 --proxy_context_type=stdfactorize_context --save_prefix=zag_svd_svd_prop_0.5_retrained --resume_mode=standard --res_file=28_March_2018_Wednesday_16_20_08zag_for_factorize_checkpoint_0_svd_factorize_0.5 --load_nonstrict --cuda
+
+Approx number of multiplies: 66 436 224
+
+Accuracy : 0.8483.
+
+
+
 ## l0 channel pruning (lambda=0.0000001)
 **Model** : --model_type=squeezenet --squeezenet_out_dim=10 --squeezenet_in_channels=3 --squeezenet_mode=zag_fire --squeezenet_zag_fire_dropout=0 --squeezenet_pool_interval_mode=multiply --squeezenet_base=16 --squeezenet_freq=9 --squeezenet_num_fires=24 --squeezenet_pool_interval=9 --squeezenet_conv1_stride=1 --squeezenet_conv1_size=3 --squeezenet_num_conv1_filters=16 --squeezenet_pooling_count_offset=0 --squeezenet_max_pool_size=2 --batch_size=64 --num_epochs=120 --optimizer=sgd --sgd_momentum=0.9 --init_lr=0.2 --lr_scheduler=epoch_anneal --epoch_anneal_numcycles=1 --epoch_anneal_save_last --squeezenet_num_layer_chunks=1 --cifar_random_erase --proxy_context_type=l0reg_context --enable_l0reg --l0reg_lambda=0.0000001 --report_unpruned --use_all_params --save_every_epoch --use_no_grad --count_multiplies_every_cycle --cuda
 
