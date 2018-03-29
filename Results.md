@@ -11,6 +11,15 @@ Accuracy: 0.8987.
 
 ## Matrix Factorization
 
+**Model ** --save_prefix=zag --dataset_for_classification=cifar10 --model_type=squeezenet --squeezenet_out_dim=10 --squeezenet_in_channels=3 --squeezenet_mode=zag_fire --squeezenet_zag_fire_dropout=0 --squeezenet_pool_interval_mode=multiply --squeezenet_base=16 --squeezenet_freq=9 --squeezenet_num_fires=24 --squeezenet_pool_interval=9 --squeezenet_conv1_stride=1 --squeezenet_conv1_size=3 --squeezenet_num_conv1_filters=16 --squeezenet_pooling_count_offset=0 --squeezenet_max_pool_size=2 --batch_size=64 --num_epochs=120 --optimizer=sgd --sgd_momentum=0.9 --init_lr=0.2 --lr_scheduler=epoch_anneal --epoch_anneal_numcycles=1 --epoch_anneal_save_last --squeezenet_num_layer_chunks=1 --squeezenet_zag_dont_bypass_last --count_multiplies_every_cycle --factorize_use_factors --create_svd_rank_prop=0.7 --proxy_context_type=stdfactorize_context --save_prefix=zag_svd_svd_prop_0.7_retrained --resume_mode=standard --res_file=28_March_2018_Wednesday_16_2
+
+Accuracy is 0.8735
+
+Approx number of multiplies: 96579968
+
+
+
+
 **Model** --save_prefix=zag --dataset_for_classification=cifar10 --model_type=squeezenet --squeezenet_out_dim=10 --squeezenet_in_channels=3 --squeezenet_mode=zag_fire --squeezenet_zag_fire_dropout=0 --squeezenet_pool_interval_mode=multiply --squeezenet_base=16 --squeezenet_freq=9 --squeezenet_num_fires=24 --squeezenet_pool_interval=9 --squeezenet_conv1_stride=1 --squeezenet_conv1_size=3 --squeezenet_num_conv1_filters=16 --squeezenet_pooling_count_offset=0 --squeezenet_max_pool_size=2 --batch_size=64 --num_epochs=120 --optimizer=sgd --sgd_momentum=0.9 --init_lr=0.2 --lr_scheduler=epoch_anneal --epoch_anneal_numcycles=1 --epoch_anneal_save_last --squeezenet_num_layer_chunks=1 --squeezenet_zag_dont_bypass_last --res_file=28_March_2018_Wednesday_16_20_08zag_for_factorize_checkpoint_0 --resume_mode=standard --load_nonstrict --save_prefix=zag_svd --factorize_trained --proxy_context_type=stdfactorize_context --create_svd_rank_prop=1 --factorize_svd_rank_prop=0.6 --cuda
 
 Accuracy is 0.866
