@@ -8,6 +8,24 @@ Approx number of multiplies: 118 448 128
 
 Accuracy: 0.8987.
 
+## Early Exiting 
+
+ARGFILE=./sh/argfiles/zag_small
+RESUME_FILENAME=29_March_2018_Thursday_11_56_05zag_branchy_checkpoint_0
+SAVE_PREFIX=zag_branch_eval
+ENTROPY_THRESHOLD=0.5
+REPORT_FILENAME=./reports/zag_branch_$ENTROPY_THRESHOLD
+python -m examples.lab $(cat $ARGFILE)   --proxy_context_type=no_context  --    save_prefix=$SAVE_PREFIX  --resume_mode=standard  --get_forking_props_on_val  --res_file=${RESUME_FILENAME}  --count_multiplies --cuda  --                      squeezenet_use_forking --squeezenet_fork_after_chunks 0 1  --                   squeezenet_num_layer_chunks=3 --squeezenet_use_non_default_layer_splits --      squeezenet_layer_splits 0 3 12 --squeezenet_fork_early_exit   --                squeezenet_fork_entropy_threshold $ENTROPY_THRESHOLD   --batch_size=1 --cuda
+
+Number of parameters: 613982
+
+| Entropy Threshold| Average Aprox Number of multiplies | |
+|------------------|---------------------|---------|
+| 0                |125 378 560          | 0.8799  |
+|0.2               |91440439             | 0.8669  |
+|0.5               |69387919             |0.8334|
+|2                 |13 756 612.          | 0.622   |
+
 
 ## Matrix Factorization
 
