@@ -14,5 +14,6 @@ To Do:
 - [ ] compare factorized zagnet with retraining to the same (factorized) architecture trained from scratch,
 - [ ] Compare l0 penalized zagnet with retraining with same architecture
 - [ ] compare l0 penalized zagnet with scheduled pruning
-- [ ] Try branchynet
+- [x] Try branchynet
 - [ ] compare l0 penalized zagnet with shufflenet with similar number of multiplies 
+- [x] time the forward pass of various networks in pytorch
