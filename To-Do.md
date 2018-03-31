@@ -18,3 +18,4 @@ To Do:
 - [ ] compare l0 penalized zagnet with shufflenet with similar number of multiplies 
 - [ ] time the forward pass of various networks in pytorch
 - [ ] Try MSDnets
+- [ ] Try Network slimming
