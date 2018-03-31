@@ -19,3 +19,4 @@ To Do:
 - [ ] time the forward pass of various networks in pytorch
 - [ ] Try MSDnets
 - [ ] Try Network slimming
+- [ ] Figure out why my parameter counts are slightly off compared to the wide res net paper
