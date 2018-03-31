@@ -16,4 +16,5 @@ To Do:
 - [ ] compare l0 penalized zagnet with scheduled pruning
 - [x] Try branchynet
 - [ ] compare l0 penalized zagnet with shufflenet with similar number of multiplies 
-- [x] time the forward pass of various networks in pytorch
+- [ ] time the forward pass of various networks in pytorch
+- [ ] Try MSDnets
