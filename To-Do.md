@@ -17,6 +17,7 @@ To Do:
 - [x] Try branchynet
 - [ ] compare l0 penalized zagnet with shufflenet with similar number of multiplies 
 - [ ] time the forward pass of various networks in pytorch
-- [ ] Try MSDnets
+- [x] Try MSDnets
+- [ ] Try MSDnets with forking
 - [ ] Try Network slimming
 - [ ] Figure out why my parameter counts are slightly off compared to the wide res net paper (Answer appears to be that in WRN-n-k, n denotes the number of convolutional layers, not the number of residual blocks)
