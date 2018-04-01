@@ -20,4 +20,5 @@ To Do:
 - [x] Try MSDnets
 - [ ] Try MSDnets with forking
 - [ ] Try Network slimming
+- [ ] Figure out a way to correctly count the number of multiplies in the preceding convolutional when a batch norm is pruned by Network slimming
 - [ ] Figure out why my parameter counts are slightly off compared to the wide res net paper (Answer appears to be that in WRN-n-k, n denotes the number of convolutional layers, not the number of residual blocks)
