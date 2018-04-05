@@ -24,3 +24,4 @@ To Do:
 - [ ] Figure out why my parameter counts are slightly off compared to the wide res net paper (Answer appears to be that in WRN-n-k, n denotes the number of convolutional layers, not the number of residual blocks)
 - [x] Make plots of effect of various pruning schemes 
 - [ ] make more plots
+- [ ] Compare network slimming to naive pruning and to training the same architecture from scratch
