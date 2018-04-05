@@ -9,6 +9,8 @@
 
 Test Accuracy: 0.9487
 
+Unpruned masks: 8203.0 / 11856
+
 multiplies: 294972928
 
 ## Prune 30% masks via network slimming of masks and retrain
