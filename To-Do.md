@@ -28,3 +28,4 @@ To Do:
 - [ ] add weight decay to l0 regularization
 - [ ] compare input, output channel pruning
 - [ ] Plot flop reduction per layer
+- [ ]  Consider group batch norms pruning for shuffle net
