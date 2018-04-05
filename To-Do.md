@@ -19,6 +19,7 @@ To Do:
 - [ ] time the forward pass of various networks in pytorch
 - [x] Try MSDnets
 - [ ] Try MSDnets with forking
-- [ ] Try Network slimming (thought: if we half a batch norm scale parameter, can't we just double the convolutional weights in the following layer to avoid any effect.)
+- [x] Try Network slimming (thought: if we half a batch norm scale parameter, can't we just double the convolutional weights in the following layer to avoid any effect.)
 - [ ] Figure out a way to correctly count the number of multiplies in the preceding convolutional when a batch norm is pruned by Network slimming
 - [ ] Figure out why my parameter counts are slightly off compared to the wide res net paper (Answer appears to be that in WRN-n-k, n denotes the number of convolutional layers, not the number of residual blocks)
+- [ ] Make plots of effect of various pruning schemes 
