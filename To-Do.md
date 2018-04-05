@@ -26,3 +26,4 @@ To Do:
 - [ ] make more plots
 - [ ] Compare network slimming to naive pruning and to training the same architecture from scratch
 - [ ] add weight decay to l0 regularization
+- [ ] compare input, output channel pruning
